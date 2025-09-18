@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">App_GastosPersonales</string>
+
+    <string-array name="tipos">
+        <item>Ingreso</item>
+        <item>Egreso</item>
+    </string-array>
+
+    <string-array name="categorias">
+        <item>Alimentación</item>
+        <item>Transporte</item>
+        <item>Entretenimiento</item>
+        <item>Salud</item>
+        <item>Otros</item>
+    </string-array>
+
+</resources>
